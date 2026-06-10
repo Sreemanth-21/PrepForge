@@ -1,0 +1,112 @@
+---
+Company: Amazon | Role: SDE Intern | Round: Bar Raiser
+Questions asked: Explain your previous project., Find the max element in an array., Design a URL shortener., Find nth Fibonacci number using DP., How do you handle conflict?
+Topics covered: Arrays
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: OA
+Questions asked: Explain ACID properties., Implement a LRU Cache., Design a URL shortener., Find the max element in an array., Write code to reverse a string.
+Topics covered: Behavioral, Dynamic Programming
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: Bar Raiser
+Questions asked: Write code to reverse a string., Explain ACID properties., Find nth Fibonacci number using DP., How do you handle conflict?, Implement a LRU Cache.
+Topics covered: Strings
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: DSA Round
+Questions asked: Find nth Fibonacci number using DP., Implement a LRU Cache., Explain your previous project.
+Topics covered: Arrays, Behavioral
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: LP Round
+Questions asked: Implement a LRU Cache., Find nth Fibonacci number using DP., Write code to reverse a string.
+Topics covered: Arrays
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: Bar Raiser
+Questions asked: Detect cycle in a directed graph., Design a URL shortener., Explain your previous project., Find the max element in an array.
+Topics covered: Strings, Arrays
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: Bar Raiser
+Questions asked: How do you handle conflict?, Find nth Fibonacci number using DP., Detect cycle in a directed graph., Explain ACID properties.
+Topics covered: System Design
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: Bar Raiser
+Questions asked: How do you handle conflict?, Find nth Fibonacci number using DP., Detect cycle in a directed graph.
+Topics covered: Behavioral, Trees
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: LP Round
+Questions asked: Implement a LRU Cache., Explain your previous project., Explain ACID properties., Write code to reverse a string.
+Topics covered: Dynamic Programming
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: OA
+Questions asked: Explain your previous project., Find nth Fibonacci number using DP., Write code to reverse a string.
+Topics covered: Strings, Dynamic Programming
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: LP Round
+Questions asked: How do you handle conflict?, Implement a LRU Cache., Find the max element in an array., Find nth Fibonacci number using DP.
+Topics covered: Arrays, Trees
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: LP Round
+Questions asked: Design a URL shortener., Explain your previous project., Find the max element in an array., Explain ACID properties., Detect cycle in a directed graph.
+Topics covered: Arrays
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: OA
+Questions asked: How do you handle conflict?, Implement a LRU Cache., Find the max element in an array., Write code to reverse a string.
+Topics covered: Strings, Arrays, Dynamic Programming
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Amazon | Role: SDE Intern | Round: OA
+Questions asked: Explain your previous project., Explain ACID properties., Design a URL shortener., Find nth Fibonacci number using DP., Write code to reverse a string.
+Topics covered: Arrays, Trees
+Difficulty: Hard
+Outcome: Selected
+---
+

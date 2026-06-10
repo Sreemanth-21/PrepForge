@@ -1,0 +1,120 @@
+---
+Company: TCS | Role: SDE Fresher | Round: HR
+Questions asked: Explain your previous project., Find the max element in an array., Detect cycle in a directed graph., Design a URL shortener., Write code to reverse a string.
+Topics covered: OOP, Strings
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: TCS NQT
+Questions asked: Find the max element in an array., Explain your previous project., Find nth Fibonacci number using DP., How do you handle conflict?, Design a URL shortener.
+Topics covered: Behavioral, Aptitude
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: HR
+Questions asked: How do you handle conflict?, Detect cycle in a directed graph., Explain ACID properties., Explain your previous project., Find nth Fibonacci number using DP.
+Topics covered: Behavioral, SQL, Aptitude
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: HR
+Questions asked: Detect cycle in a directed graph., How do you handle conflict?, Write code to reverse a string., Explain ACID properties.
+Topics covered: Strings, Arrays
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: HR
+Questions asked: Implement a LRU Cache., Explain ACID properties., Detect cycle in a directed graph., Write code to reverse a string.
+Topics covered: OOP
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Design a URL shortener., Detect cycle in a directed graph., Find the max element in an array.
+Topics covered: SQL, Strings
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: HR
+Questions asked: Find nth Fibonacci number using DP., Explain your previous project., Write code to reverse a string.
+Topics covered: Arrays
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: MR
+Questions asked: Explain ACID properties., Find nth Fibonacci number using DP., Find the max element in an array.
+Topics covered: Behavioral
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: TCS NQT
+Questions asked: Write code to reverse a string., Explain ACID properties., Explain your previous project.
+Topics covered: OOP, Aptitude
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Detect cycle in a directed graph., Explain ACID properties., Design a URL shortener., How do you handle conflict?
+Topics covered: Aptitude, Arrays
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: HR
+Questions asked: Find nth Fibonacci number using DP., Detect cycle in a directed graph., Find the max element in an array., How do you handle conflict?, Explain your previous project.
+Topics covered: Aptitude, OOP
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: MR
+Questions asked: Design a URL shortener., Implement a LRU Cache., Find the max element in an array., Detect cycle in a directed graph.
+Topics covered: Strings, OOP
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: HR
+Questions asked: Explain ACID properties., Design a URL shortener., Write code to reverse a string., Find the max element in an array.
+Topics covered: Aptitude, Behavioral
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: Technical Interview
+Questions asked: How do you handle conflict?, Explain your previous project., Design a URL shortener.
+Topics covered: OOP
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: TCS | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Find the max element in an array., Detect cycle in a directed graph., How do you handle conflict?
+Topics covered: Behavioral
+Difficulty: Easy
+Outcome: Pending
+---
+

@@ -1,0 +1,104 @@
+---
+Company: Adobe | Role: SDE Intern | Round: HR
+Questions asked: Detect cycle in a directed graph., Find the max element in an array., Write code to reverse a string.
+Topics covered: Dynamic Programming, Arrays
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: DSA Round
+Questions asked: Explain your previous project., Write code to reverse a string., Detect cycle in a directed graph., Find nth Fibonacci number using DP.
+Topics covered: Behavioral
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: OA
+Questions asked: Explain ACID properties., Design a URL shortener., Find nth Fibonacci number using DP., Find the max element in an array., Implement a LRU Cache.
+Topics covered: Networking, Dynamic Programming
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: CS Fundamentals
+Questions asked: Implement a LRU Cache., Design a URL shortener., Find nth Fibonacci number using DP.
+Topics covered: OS, Arrays
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: HR
+Questions asked: Explain your previous project., Find nth Fibonacci number using DP., Explain ACID properties., Implement a LRU Cache., Find the max element in an array.
+Topics covered: Arrays, Behavioral
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: CS Fundamentals
+Questions asked: How do you handle conflict?, Find nth Fibonacci number using DP., Explain ACID properties., Write code to reverse a string., Explain your previous project.
+Topics covered: Behavioral
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: OA
+Questions asked: Explain your previous project., Write code to reverse a string., How do you handle conflict?, Find nth Fibonacci number using DP., Detect cycle in a directed graph.
+Topics covered: Networking
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: DSA Round
+Questions asked: Design a URL shortener., Write code to reverse a string., Explain ACID properties.
+Topics covered: Trees, OS
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: DSA Round
+Questions asked: Implement a LRU Cache., Explain ACID properties., Find nth Fibonacci number using DP., Find the max element in an array., Detect cycle in a directed graph.
+Topics covered: Dynamic Programming, OS, Arrays
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: OA
+Questions asked: Explain your previous project., Detect cycle in a directed graph., Find nth Fibonacci number using DP., Design a URL shortener.
+Topics covered: Trees
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: OA
+Questions asked: Design a URL shortener., Explain ACID properties., Find nth Fibonacci number using DP.
+Topics covered: Networking, Dynamic Programming
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: OA
+Questions asked: Find the max element in an array., Write code to reverse a string., Explain ACID properties., How do you handle conflict?, Find nth Fibonacci number using DP.
+Topics covered: Dynamic Programming, Networking
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Adobe | Role: SDE Intern | Round: CS Fundamentals
+Questions asked: How do you handle conflict?, Design a URL shortener., Detect cycle in a directed graph.
+Topics covered: Arrays
+Difficulty: Medium
+Outcome: Selected
+---
+

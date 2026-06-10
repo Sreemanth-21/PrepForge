@@ -1,0 +1,80 @@
+---
+Company: Swiggy | Role: SDE Intern | Round: HR
+Questions asked: How do you handle conflict?, Explain ACID properties., Explain your previous project.
+Topics covered: OOP
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: DSA Round
+Questions asked: Design a URL shortener., How do you handle conflict?, Detect cycle in a directed graph., Explain your previous project.
+Topics covered: System Design
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: Low Level Design
+Questions asked: Find the max element in an array., Detect cycle in a directed graph., Find nth Fibonacci number using DP., Explain ACID properties.
+Topics covered: Behavioral, Arrays
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: OA
+Questions asked: Write code to reverse a string., Explain ACID properties., Explain your previous project., Detect cycle in a directed graph., Design a URL shortener.
+Topics covered: Trees, System Design
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: Low Level Design
+Questions asked: Detect cycle in a directed graph., Implement a LRU Cache., Design a URL shortener., How do you handle conflict?
+Topics covered: OOP
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: DSA Round
+Questions asked: Detect cycle in a directed graph., Implement a LRU Cache., Write code to reverse a string.
+Topics covered: Arrays, OOP
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: DSA Round
+Questions asked: Write code to reverse a string., Find nth Fibonacci number using DP., Design a URL shortener.
+Topics covered: OOP, Trees
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: OA
+Questions asked: Find nth Fibonacci number using DP., Explain your previous project., Design a URL shortener.
+Topics covered: OOP
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: DSA Round
+Questions asked: Explain your previous project., Detect cycle in a directed graph., Find the max element in an array., Implement a LRU Cache., Write code to reverse a string.
+Topics covered: Trees
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Swiggy | Role: SDE Intern | Round: OA
+Questions asked: Write code to reverse a string., How do you handle conflict?, Detect cycle in a directed graph., Find the max element in an array.
+Topics covered: Arrays, OOP
+Difficulty: Easy
+Outcome: Pending
+---
+

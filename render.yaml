@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: prepforge-backend
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: CHROMA_PATH
+        value: /data/chroma_db
+    disk:
+      name: chroma-storage
+      mountPath: /data/chroma_db
+      sizeGB: 1

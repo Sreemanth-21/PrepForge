@@ -1,0 +1,120 @@
+---
+Company: Google | Role: SDE Intern | Round: OA
+Questions asked: Find the max element in an array., Detect cycle in a directed graph., Find nth Fibonacci number using DP., Explain your previous project., Implement a LRU Cache.
+Topics covered: Behavioral
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 1
+Questions asked: Explain your previous project., Write code to reverse a string., Design a URL shortener., Find the max element in an array., Find nth Fibonacci number using DP.
+Topics covered: Behavioral, Dynamic Programming
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Google | Role: SDE Intern | Round: OA
+Questions asked: Explain ACID properties., Design a URL shortener., Detect cycle in a directed graph., How do you handle conflict?
+Topics covered: Graphs, Dynamic Programming
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 1
+Questions asked: Explain ACID properties., How do you handle conflict?, Detect cycle in a directed graph., Design a URL shortener., Explain your previous project.
+Topics covered: Graphs, System Design
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 2
+Questions asked: Find nth Fibonacci number using DP., Detect cycle in a directed graph., Explain ACID properties.
+Topics covered: Dynamic Programming, Trees, System Design
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 2
+Questions asked: Explain ACID properties., How do you handle conflict?, Find the max element in an array., Find nth Fibonacci number using DP.
+Topics covered: Graphs, Dynamic Programming
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: Googleyness HR
+Questions asked: Design a URL shortener., How do you handle conflict?, Detect cycle in a directed graph., Write code to reverse a string., Find nth Fibonacci number using DP.
+Topics covered: Dynamic Programming
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Google | Role: SDE Intern | Round: OA
+Questions asked: Design a URL shortener., Explain your previous project., Find the max element in an array., Implement a LRU Cache., Find nth Fibonacci number using DP.
+Topics covered: Dynamic Programming, Graphs, Arrays
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: Googleyness HR
+Questions asked: How do you handle conflict?, Implement a LRU Cache., Explain your previous project., Explain ACID properties.
+Topics covered: System Design, Arrays, Trees
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 2
+Questions asked: How do you handle conflict?, Explain ACID properties., Design a URL shortener.
+Topics covered: System Design
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Google | Role: SDE Intern | Round: OA
+Questions asked: Implement a LRU Cache., Detect cycle in a directed graph., Find nth Fibonacci number using DP., Design a URL shortener.
+Topics covered: Behavioral
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: Googleyness HR
+Questions asked: Implement a LRU Cache., Detect cycle in a directed graph., Design a URL shortener.
+Topics covered: System Design, Dynamic Programming
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 2
+Questions asked: Find nth Fibonacci number using DP., Explain your previous project., Write code to reverse a string.
+Topics covered: Dynamic Programming, Behavioral, Trees
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 1
+Questions asked: Find nth Fibonacci number using DP., How do you handle conflict?, Find the max element in an array., Explain your previous project.
+Topics covered: Trees, Dynamic Programming, Graphs
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Google | Role: SDE Intern | Round: DSA Round 1
+Questions asked: Find the max element in an array., Write code to reverse a string., Implement a LRU Cache., Design a URL shortener., Explain ACID properties.
+Topics covered: System Design
+Difficulty: Medium
+Outcome: Pending
+---
+

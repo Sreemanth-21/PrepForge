@@ -1,0 +1,112 @@
+---
+Company: Uber | Role: SDE Intern | Round: DSA Round 2
+Questions asked: Write code to reverse a string., Find nth Fibonacci number using DP., Design a URL shortener., Find the max element in an array., Explain ACID properties.
+Topics covered: System Design
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: OA
+Questions asked: Explain your previous project., How do you handle conflict?, Find nth Fibonacci number using DP., Detect cycle in a directed graph., Implement a LRU Cache.
+Topics covered: Arrays, Trees
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: OA
+Questions asked: Implement a LRU Cache., Explain your previous project., Explain ACID properties., Write code to reverse a string.
+Topics covered: Trees, Dynamic Programming
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: OA
+Questions asked: Explain your previous project., Find nth Fibonacci number using DP., Detect cycle in a directed graph.
+Topics covered: Arrays, Trees
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: OA
+Questions asked: Write code to reverse a string., How do you handle conflict?, Design a URL shortener.
+Topics covered: Arrays, Graphs
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: DSA Round 1
+Questions asked: Write code to reverse a string., Detect cycle in a directed graph., Explain ACID properties., Explain your previous project., Find nth Fibonacci number using DP.
+Topics covered: Dynamic Programming
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: OA
+Questions asked: Write code to reverse a string., Design a URL shortener., Explain ACID properties.
+Topics covered: Graphs
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: System Design
+Questions asked: Detect cycle in a directed graph., Design a URL shortener., Write code to reverse a string., Find nth Fibonacci number using DP., Explain your previous project.
+Topics covered: Dynamic Programming, Arrays, System Design
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: System Design
+Questions asked: Explain ACID properties., Implement a LRU Cache., Design a URL shortener.
+Topics covered: System Design
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: DSA Round 1
+Questions asked: Find the max element in an array., How do you handle conflict?, Implement a LRU Cache.
+Topics covered: Arrays, Dynamic Programming
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: DSA Round 1
+Questions asked: Implement a LRU Cache., Design a URL shortener., Detect cycle in a directed graph.
+Topics covered: Trees
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: OA
+Questions asked: Find the max element in an array., Write code to reverse a string., Explain your previous project., Implement a LRU Cache., Design a URL shortener.
+Topics covered: Trees
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: DSA Round 2
+Questions asked: How do you handle conflict?, Find nth Fibonacci number using DP., Explain ACID properties.
+Topics covered: System Design, Graphs
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Uber | Role: SDE Intern | Round: System Design
+Questions asked: Design a URL shortener., Implement a LRU Cache., Find the max element in an array., Detect cycle in a directed graph., Explain your previous project.
+Topics covered: System Design
+Difficulty: Easy
+Outcome: Pending
+---
+

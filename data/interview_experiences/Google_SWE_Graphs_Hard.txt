@@ -1,0 +1,13 @@
+Company: Google
+Role: SWE
+Round: Virtual Onsite 2
+
+Questions asked:
+1. Given a 2D grid representing a map of islands and water, find the number of islands (connected components). Follow-up: what if the grid is too large to fit in memory?
+2. Find the shortest path between two nodes in a weighted graph representing a city's intersections.
+
+Topics covered:
+Graphs, BFS, DFS, Dijkstra's Algorithm
+
+Outcome:
+Rejected. I solved the first question but struggled with the space complexity of the follow-up. I ran out of time on the second question.

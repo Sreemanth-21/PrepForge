@@ -1,0 +1,80 @@
+---
+Company: Infosys | Role: SDE Fresher | Round: HR Interview
+Questions asked: Detect cycle in a directed graph., Implement a LRU Cache., Explain ACID properties., Find nth Fibonacci number using DP., Write code to reverse a string.
+Topics covered: Arrays
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Write code to reverse a string., Explain your previous project., Find nth Fibonacci number using DP., Detect cycle in a directed graph.
+Topics covered: Arrays, SQL
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: HR Interview
+Questions asked: Implement a LRU Cache., Explain ACID properties., Design a URL shortener., Explain your previous project.
+Topics covered: Arrays, OOP
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: HR Interview
+Questions asked: Explain your previous project., Design a URL shortener., Find nth Fibonacci number using DP., How do you handle conflict?, Detect cycle in a directed graph.
+Topics covered: Arrays
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: HR Interview
+Questions asked: Explain your previous project., Write code to reverse a string., Explain ACID properties.
+Topics covered: SQL, OS, Behavioral
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Explain ACID properties., Write code to reverse a string., Explain your previous project., Detect cycle in a directed graph., Design a URL shortener.
+Topics covered: Strings, OS, Arrays
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: Online Test
+Questions asked: Explain ACID properties., How do you handle conflict?, Implement a LRU Cache., Write code to reverse a string., Find the max element in an array.
+Topics covered: Behavioral, Strings
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: Online Test
+Questions asked: Find nth Fibonacci number using DP., Find the max element in an array., Explain ACID properties., Implement a LRU Cache.
+Topics covered: Behavioral, Strings
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: HR Interview
+Questions asked: How do you handle conflict?, Find the max element in an array., Design a URL shortener., Explain your previous project.
+Topics covered: Strings
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Infosys | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Find nth Fibonacci number using DP., Find the max element in an array., Explain ACID properties., Implement a LRU Cache.
+Topics covered: Behavioral
+Difficulty: Easy
+Outcome: Selected
+---
+

@@ -1,0 +1,80 @@
+---
+Company: Razorpay | Role: SDE Intern | Round: OA
+Questions asked: Design a URL shortener., Detect cycle in a directed graph., Find nth Fibonacci number using DP., Explain your previous project., Explain ACID properties.
+Topics covered: Arrays
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: System Design
+Questions asked: How do you handle conflict?, Design a URL shortener., Explain your previous project., Find the max element in an array.
+Topics covered: System Design, SQL, Trees
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: OA
+Questions asked: Detect cycle in a directed graph., Implement a LRU Cache., Explain ACID properties., Design a URL shortener.
+Topics covered: Behavioral, Trees
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: System Design
+Questions asked: Find nth Fibonacci number using DP., Write code to reverse a string., Explain ACID properties., Implement a LRU Cache., Detect cycle in a directed graph.
+Topics covered: SQL, Behavioral
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: System Design
+Questions asked: Explain ACID properties., Find nth Fibonacci number using DP., Explain your previous project.
+Topics covered: Arrays, SQL
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: System Design
+Questions asked: Find the max element in an array., Explain ACID properties., Detect cycle in a directed graph., Find nth Fibonacci number using DP.
+Topics covered: Behavioral, Trees
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: OA
+Questions asked: How do you handle conflict?, Implement a LRU Cache., Design a URL shortener., Explain ACID properties., Write code to reverse a string.
+Topics covered: Arrays
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: OA
+Questions asked: Write code to reverse a string., Find nth Fibonacci number using DP., Explain ACID properties.
+Topics covered: Behavioral, SQL, System Design
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: Culture Fit HR
+Questions asked: Explain your previous project., Detect cycle in a directed graph., Write code to reverse a string., How do you handle conflict?
+Topics covered: SQL, Trees
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Razorpay | Role: SDE Intern | Round: Culture Fit HR
+Questions asked: Detect cycle in a directed graph., Find nth Fibonacci number using DP., Design a URL shortener., Explain ACID properties.
+Topics covered: SQL
+Difficulty: Medium
+Outcome: Selected
+---
+

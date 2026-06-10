@@ -1,0 +1,120 @@
+---
+Company: Cognizant | Role: SDE Fresher | Round: HR
+Questions asked: Find the max element in an array., Detect cycle in a directed graph., How do you handle conflict?, Find nth Fibonacci number using DP.
+Topics covered: Testing, SQL
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: SDET Test
+Questions asked: Find the max element in an array., How do you handle conflict?, Find nth Fibonacci number using DP., Write code to reverse a string., Implement a LRU Cache.
+Topics covered: Testing
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: SDET Test
+Questions asked: Implement a LRU Cache., Explain your previous project., Find the max element in an array., How do you handle conflict?
+Topics covered: SQL, OOP, Strings
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Detect cycle in a directed graph., Design a URL shortener., Implement a LRU Cache., Find the max element in an array., Write code to reverse a string.
+Topics covered: SQL, Strings
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: HR
+Questions asked: Find the max element in an array., Design a URL shortener., Explain your previous project., Write code to reverse a string., How do you handle conflict?
+Topics covered: SQL
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Explain your previous project., Detect cycle in a directed graph., Write code to reverse a string., Find nth Fibonacci number using DP.
+Topics covered: SQL
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: SDET Test
+Questions asked: Explain your previous project., Detect cycle in a directed graph., Design a URL shortener., Write code to reverse a string.
+Topics covered: Strings
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: SDET Test
+Questions asked: Find nth Fibonacci number using DP., Implement a LRU Cache., Explain your previous project., Explain ACID properties., Write code to reverse a string.
+Topics covered: Behavioral
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: SDET Test
+Questions asked: Write code to reverse a string., Find nth Fibonacci number using DP., Find the max element in an array., How do you handle conflict?
+Topics covered: SQL, Arrays
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: SDET Test
+Questions asked: Find the max element in an array., Explain your previous project., Implement a LRU Cache.
+Topics covered: OOP
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Find nth Fibonacci number using DP., Find the max element in an array., Design a URL shortener., Implement a LRU Cache.
+Topics covered: OOP, Testing
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Implement a LRU Cache., Design a URL shortener., Detect cycle in a directed graph., Explain your previous project., How do you handle conflict?
+Topics covered: Strings, SQL, OOP
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: HR
+Questions asked: Detect cycle in a directed graph., Explain ACID properties., How do you handle conflict?, Find the max element in an array., Find nth Fibonacci number using DP.
+Topics covered: Behavioral
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: HR
+Questions asked: Explain your previous project., Design a URL shortener., How do you handle conflict?, Write code to reverse a string.
+Topics covered: OOP
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Cognizant | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Detect cycle in a directed graph., Design a URL shortener., How do you handle conflict?, Implement a LRU Cache., Write code to reverse a string.
+Topics covered: OOP
+Difficulty: Medium
+Outcome: Selected
+---
+

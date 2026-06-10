@@ -1,0 +1,13 @@
+Company: ADP
+Role: SDE Intern
+Round: Technical Round 1
+
+Questions asked:
+1. Write a function to find the maximum subarray sum (Kadane's Algorithm).
+2. Given a list of employee records, write a SQL query to find the second highest salary.
+
+Topics covered:
+Arrays, SQL, Sliding Window
+
+Outcome:
+Selected for next round. The interviewer was friendly and helped me when I got stuck on the SQL query syntax.

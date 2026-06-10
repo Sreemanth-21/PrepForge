@@ -1,0 +1,104 @@
+---
+Company: Wipro | Role: SDE Fresher | Round: HR
+Questions asked: Explain ACID properties., Design a URL shortener., Write code to reverse a string., Find the max element in an array.
+Topics covered: SQL
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Find the max element in an array., Explain ACID properties., How do you handle conflict?, Implement a LRU Cache., Find nth Fibonacci number using DP.
+Topics covered: SQL
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Find the max element in an array., Detect cycle in a directed graph., How do you handle conflict?
+Topics covered: SQL, OOP
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: NLTH Test
+Questions asked: Detect cycle in a directed graph., How do you handle conflict?, Explain ACID properties., Write code to reverse a string., Find nth Fibonacci number using DP.
+Topics covered: Behavioral
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: NLTH Test
+Questions asked: Implement a LRU Cache., Design a URL shortener., Detect cycle in a directed graph., Find the max element in an array.
+Topics covered: Strings, SQL
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: NLTH Test
+Questions asked: How do you handle conflict?, Find nth Fibonacci number using DP., Design a URL shortener., Find the max element in an array., Implement a LRU Cache.
+Topics covered: Networking
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: Technical Interview
+Questions asked: Detect cycle in a directed graph., How do you handle conflict?, Explain your previous project., Explain ACID properties., Design a URL shortener.
+Topics covered: OOP
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: HR
+Questions asked: Find nth Fibonacci number using DP., Explain ACID properties., Write code to reverse a string., Implement a LRU Cache.
+Topics covered: SQL, Behavioral, Arrays
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: NLTH Test
+Questions asked: Implement a LRU Cache., Find the max element in an array., Detect cycle in a directed graph., Design a URL shortener.
+Topics covered: OOP, SQL
+Difficulty: Hard
+Outcome: Pending
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: HR
+Questions asked: How do you handle conflict?, Write code to reverse a string., Detect cycle in a directed graph.
+Topics covered: Arrays, Behavioral, OOP
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: NLTH Test
+Questions asked: Explain your previous project., Find the max element in an array., Detect cycle in a directed graph., Design a URL shortener., How do you handle conflict?
+Topics covered: OOP
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: HR
+Questions asked: Explain your previous project., Find nth Fibonacci number using DP., Write code to reverse a string., Design a URL shortener.
+Topics covered: Strings
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Wipro | Role: SDE Fresher | Round: NLTH Test
+Questions asked: Explain ACID properties., Write code to reverse a string., Explain your previous project., Find nth Fibonacci number using DP.
+Topics covered: OOP
+Difficulty: Easy
+Outcome: Pending
+---
+

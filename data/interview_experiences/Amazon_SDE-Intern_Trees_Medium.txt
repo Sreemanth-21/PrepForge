@@ -1,0 +1,14 @@
+Company: Amazon
+Role: SDE Intern
+Round: Virtual Onsite 1
+
+Questions asked:
+1. Tell me about a time you disagreed with a team member. (Leadership Principle: Have Backbone; Disagree and Commit)
+2. Given a binary tree, return the level order traversal of its nodes' values.
+3. Serialize and deserialize a binary tree.
+
+Topics covered:
+Trees, BFS, Leadership Principles, Strings
+
+Outcome:
+Selected. I used the STAR method effectively for the behavioral question and provided optimal solutions for both coding questions.

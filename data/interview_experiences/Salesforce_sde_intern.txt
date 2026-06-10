@@ -1,0 +1,80 @@
+---
+Company: Salesforce | Role: SDE Intern | Round: OA
+Questions asked: Find the max element in an array., Write code to reverse a string., Explain ACID properties., How do you handle conflict?
+Topics covered: OOP, SQL
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: Technical Round 2
+Questions asked: Find the max element in an array., Design a URL shortener., How do you handle conflict?, Explain ACID properties., Find nth Fibonacci number using DP.
+Topics covered: Trees, Arrays
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: HR
+Questions asked: Find nth Fibonacci number using DP., Explain ACID properties., Design a URL shortener., Implement a LRU Cache., Find the max element in an array.
+Topics covered: OOP, Arrays
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: OA
+Questions asked: Write code to reverse a string., Find nth Fibonacci number using DP., Design a URL shortener., Find the max element in an array.
+Topics covered: SQL
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: Technical Round 2
+Questions asked: Explain your previous project., Detect cycle in a directed graph., Explain ACID properties., Write code to reverse a string., Find the max element in an array.
+Topics covered: OOP
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: Technical Round 1
+Questions asked: Detect cycle in a directed graph., Find nth Fibonacci number using DP., Explain your previous project., Design a URL shortener.
+Topics covered: Behavioral, Arrays
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: OA
+Questions asked: Design a URL shortener., Explain your previous project., Find nth Fibonacci number using DP., Write code to reverse a string., Implement a LRU Cache.
+Topics covered: Behavioral, Trees
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: OA
+Questions asked: Find nth Fibonacci number using DP., Design a URL shortener., Detect cycle in a directed graph., Implement a LRU Cache.
+Topics covered: Behavioral, OOP
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: HR
+Questions asked: Write code to reverse a string., Find nth Fibonacci number using DP., Explain ACID properties., Explain your previous project., Detect cycle in a directed graph.
+Topics covered: Behavioral
+Difficulty: Hard
+Outcome: Selected
+---
+
+---
+Company: Salesforce | Role: SDE Intern | Round: HR
+Questions asked: Implement a LRU Cache., Design a URL shortener., Find nth Fibonacci number using DP.
+Topics covered: Arrays
+Difficulty: Easy
+Outcome: Rejected
+---
+

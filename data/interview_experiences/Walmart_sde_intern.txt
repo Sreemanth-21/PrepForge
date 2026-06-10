@@ -1,0 +1,88 @@
+---
+Company: Walmart | Role: SDE Intern | Round: Technical Round
+Questions asked: Design a URL shortener., How do you handle conflict?, Implement a LRU Cache.
+Topics covered: SQL
+Difficulty: Hard
+Outcome: Rejected
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: HR
+Questions asked: Find the max element in an array., Write code to reverse a string., Find nth Fibonacci number using DP., Explain your previous project., Explain ACID properties.
+Topics covered: Dynamic Programming
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: Technical Round
+Questions asked: Detect cycle in a directed graph., Implement a LRU Cache., Find nth Fibonacci number using DP., Find the max element in an array., Explain your previous project.
+Topics covered: Dynamic Programming, Arrays, SQL
+Difficulty: Easy
+Outcome: Selected
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: System Design
+Questions asked: Implement a LRU Cache., Detect cycle in a directed graph., Find nth Fibonacci number using DP.
+Topics covered: Arrays
+Difficulty: Medium
+Outcome: Rejected
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: OA
+Questions asked: Find the max element in an array., Find nth Fibonacci number using DP., Explain ACID properties.
+Topics covered: System Design, Arrays
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: HR
+Questions asked: Find nth Fibonacci number using DP., Explain ACID properties., How do you handle conflict?
+Topics covered: System Design, Trees, Strings
+Difficulty: Medium
+Outcome: Pending
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: OA
+Questions asked: Implement a LRU Cache., Explain ACID properties., How do you handle conflict?, Find nth Fibonacci number using DP., Detect cycle in a directed graph.
+Topics covered: Dynamic Programming, Strings
+Difficulty: Easy
+Outcome: Rejected
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: OA
+Questions asked: Find nth Fibonacci number using DP., Implement a LRU Cache., Design a URL shortener., Explain your previous project.
+Topics covered: Trees, Arrays
+Difficulty: Medium
+Outcome: Selected
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: OA
+Questions asked: Find nth Fibonacci number using DP., Explain your previous project., Write code to reverse a string., Design a URL shortener.
+Topics covered: System Design
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: Technical Round
+Questions asked: How do you handle conflict?, Design a URL shortener., Explain your previous project., Find the max element in an array., Find nth Fibonacci number using DP.
+Topics covered: Dynamic Programming, Strings
+Difficulty: Easy
+Outcome: Pending
+---
+
+---
+Company: Walmart | Role: SDE Intern | Round: OA
+Questions asked: Explain your previous project., Find the max element in an array., Design a URL shortener.
+Topics covered: Arrays, Dynamic Programming
+Difficulty: Medium
+Outcome: Pending
+---
+
