@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-heading), var(--font-geist-sans), sans-serif;
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-danger: var(--accent-danger);
+  --color-accent-success: var(--accent-success);
+  --color-accent-warning: var(--accent-warning);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --color-border-color: var(--border-color);
+}
+
+:root {
+  --background: #f8f8ff;
+  --surface: #ffffff;
+  --surface-elevated: #f0f0f8;
+  --accent-primary: #6c63ff;
+  --accent-danger: #ff4d6d;
+  --accent-success: #00d68f;
+  --accent-warning: #ffaa00;
+  --text-primary: #0a0a1a;
+  --text-muted: #555577;
+  --border-color: rgba(108,99,255,0.15);
+}
+
+[data-theme="dark"] {
+  --background: #0a0a0f;
+  --surface: #12121a;
+  --surface-elevated: #1a1a2e;
+  --accent-primary: #6c63ff;
+  --accent-danger: #ff4d6d;
+  --accent-success: #00d68f;
+  --accent-warning: #ffaa00;
+  --text-primary: #f0f0ff;
+  --text-muted: #8888aa;
+  --border-color: rgba(108,99,255,0.2);
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--background);
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.3s ease-in-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
